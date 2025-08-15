@@ -530,7 +530,7 @@ void test19()
 
       canvas.rectangle(canvas.min_x(), canvas.min_y(), canvas.max_x(), canvas.max_y());
 
-      canvas.horiztonal_line_segment(canvas.min_x(), canvas.max_x(), -400.0);
+      canvas.horizontal_line_segment(canvas.min_x(), canvas.max_x(), -400.0);
 
       canvas.line_segment(-500.0, 600.0, 600.0, -500.0);
 
